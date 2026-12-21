@@ -34,9 +34,9 @@ I'm Léo, a software engineer with 7+ years building and modernizing backend sys
 
 <div align="center">
 
-![Java](https://skillicons.dev/icons?i=java,spring,python,go,ts,angular&theme=dark)
-
-![Cloud and data](https://skillicons.dev/icons?i=aws,postgres,mysql,git&theme=dark)
+![Stack](https://skillicons.dev/icons?i=java,spring,python,go&theme=dark)
+![Front](https://skillicons.dev/icons?i=angular,react,ts&theme=dark)
+![Cloud and data](https://skillicons.dev/icons?i=aws,azure,postgres,mysql,mongodb&theme=dark)
 
 </div>
 
