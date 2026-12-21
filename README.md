@@ -36,15 +36,15 @@ I'm Léo, a software engineer with 7+ years building and modernizing backend sys
 
 ![Stack](https://skillicons.dev/icons?i=java,spring,python,go&theme=dark)
 ![Front](https://skillicons.dev/icons?i=angular,react,ts&theme=dark)
-![Cloud and data](https://skillicons.dev/icons?i=aws,azure,postgres,mysql,mongodb&theme=dark)
+![Cloud and data](https://skillicons.dev/icons?i=aws,azure,postgres,mysql,dynamodb,mongodb&theme=dark)
 
 </div>
 
 | Area | Tools |
 |---|---|
-| **Backend** | Java, Spring Boot, REST APIs, Python, Go |
-| **Frontend** | Angular, React, TypeScript, HTML, CSS |
-| **Data** | PostgreSQL, MySQL, SQL Server, MongoDB |
+| **Backend** | Java, Spring Boot, Python, Go |
+| **Frontend** | Angular, React, TypeScript |
+| **Data** | PostgreSQL, MySQL, DynamoDB, MongoDB |
 | **Cloud** | AWS, Azure |
 | **Interested in** | Distributed systems, architecture, LLM integration |
 
@@ -53,5 +53,3 @@ I'm Léo, a software engineer with 7+ years building and modernizing backend sys
 
 The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/leo-nardow/).
 
-<div align="center">
-</div>
