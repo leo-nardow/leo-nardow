@@ -1,52 +1,57 @@
-## Hi! I'm Léo 👨‍💻
+<div align="center">
 
-- 🧠 **MBA:** MBA in Software Engineer
-- 🧠 **Major:** Bachelor of Science and Technology
-- 💻 **I'm currently working with:** Java, Spring Boot, SQL, Angular, AWS and AI
+# Léo Almeida
 
-##
+### Senior Full Stack Engineer · Java · Spring Boot · AWS · AI
 
- <div>
-  <a href="https://github.com/leo-nardow">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=leo-nardow&show_icons=true&theme=blueberry&include_all_commits=true&count_private=true&text_color=9fbfdd"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leo-nardow&layout=compact&langs_count=14&theme=blueberry&text_color=9fbfdd"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-leo--nardow-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leo-nardow/)
+
 </div>
 
-## 
-  
- ### **Skills:** 
- <a href="https://github.com/leo-nardow">
-<div style="display: inline_block">
-  <img align="center" alt="Leo-Java" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  <img align="center" alt="Leo-HTML5" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
-  <img align="center" alt="Leo-CSS3" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
-  <img align="center" alt="Leo-JavaScript" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
-  <img align="center" alt="Leo-TypeScript" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
-  <img align="center" alt="Leo-Python" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
-</div>
+## 📊 GitHub activity
 
-##
-
- ### Frameworks:
- <a href="https://github.com/leo-nardow">
-<div style="display: inline_block">
-  <img align="center" alt="Leo-Spring" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg">
-  <img align="center" alt="Leo-Angular" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg">
-  <img align="center" alt="Leo-Bootstrap" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg">
-</div>
-
-## 
-  ### Databases:
- <a href="https://github.com/leo-nardow">
-<div style="display: inline_block">
-  <img align="center" alt="Leo-MySql" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg">
-  <img align="center" alt="Leo-Sql" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg">
-  <img align="center" alt="Leo-PostgreSql" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg">
-</div>
-  
-## 
-
- ### **Contact me:** 
-  [<img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">](https://www.linkedin.com/in/leo-nardow/)
+<div align="center">
 
 <a href="https://github.com/leo-nardow">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=leo-nardow&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+</a>
+<a href="https://github.com/leo-nardow">
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leo-nardow&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+</a>
+
+</div>
+
+## 👋 About me
+
+I'm Léo, a software engineer with 7+ years building and modernizing backend systems. I work mostly with **Java and Spring Boot**, and I'm comfortable across the stack (Angular, Python, SQL). I hold **AWS certifications** and a **Master's degree in Cloud & AI**, so I like problems where distributed services, cloud infrastructure and machine learning meet.
+
+- 🏦 Working on a large-scale financial platform: modernizing legacy flows and migrating services.
+- ☁️ Focus on cloud architecture, reliable APIs and clean, testable code
+- 🤖 Exploring how to bring LLMs and AI tooling into backend workflows
+- 🌍 Portuguese (native) · English · French
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+![Java](https://skillicons.dev/icons?i=java,spring,python,go,ts,angular&theme=dark)
+
+![Cloud and data](https://skillicons.dev/icons?i=aws,postgres,mysql,git&theme=dark)
+
+</div>
+
+| Area | Tools |
+|---|---|
+| **Backend** | Java, Spring Boot, REST APIs, Python, Go |
+| **Frontend** | Angular, React, TypeScript, HTML, CSS |
+| **Data** | PostgreSQL, MySQL, SQL Server, MongoDB |
+| **Cloud** | AWS, Azure |
+| **Interested in** | Distributed systems, architecture, LLM integration |
+
+
+## 📬 Let's talk
+
+The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/leo-nardow/).
+
+<div align="center">
+</div>
